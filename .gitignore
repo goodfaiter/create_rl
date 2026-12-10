@@ -1,0 +1,11 @@
+# Python build / tool caches (added 2026-11-30)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.ipynb_checkpoints/

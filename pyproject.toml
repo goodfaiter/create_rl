@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "create_rl"
+version = "0.1.0"
+description = "Simulator-independent modular RL environments: module framework, managers, generic modules"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "numpy",
+    "pyyaml",
+    "omegaconf",
+    "gymnasium",
+    "matplotlib",
+    "time_series_buffer",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.uv.sources]
+time_series_buffer = { git = "https://github.com/goodfaiter/time_series_buffer.git", branch = "main" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/create_rl"]
+
+[tool.ruff]
+line-length = 140
